@@ -74,12 +74,12 @@ class Picker extends HandlebarsApplicationMixin(ApplicationV2) {
         {id: "update", icon: "fa-solid fa-pen-to-square"}
       ],
       initial: "create",
-      labelPrefix: "PICKER.TABS"
+      labelPrefix: "PICKYADVENTURER.TABS"
     }
   };
 
   get title() {
-    return `${game.i18n.localize("PICKER.label")}: ${this.adventure.name}`;
+    return `${game.i18n.localize("PICKYADVENTURER.label")}: ${this.adventure.name}`;
   }
 
   /**
@@ -95,19 +95,19 @@ class Picker extends HandlebarsApplicationMixin(ApplicationV2) {
       case "create":
         context.tab = context.tabs.create;
         context.types = this.#getDocumentList(this.toCreate);
-        context.emptyLabel = "PICKER.TABS.createEmpty";
+        context.emptyLabel = "PICKYADVENTURER.TABS.createEmpty";
         break;
       case "update":
         context.tab = context.tabs.update;
         context.types = this.#getDocumentList(this.toUpdate);
-        context.emptyLabel = "PICKER.TABS.updateEmpty";
+        context.emptyLabel = "PICKYADVENTURER.TABS.updateEmpty";
         break;
     }
     return context;
   }
 
   #getFooterButtons() {
-    return [{ type: "submit", icon: "fa-solid fa-download", label: "PICKER.ACTIONS.ImportSubmitConfirm" }];
+    return [{ type: "submit", icon: "fa-solid fa-download", label: "PICKYADVENTURER.ACTIONS.ImportSubmitConfirm" }];
   }
 
   #getDocumentList(toImport) {
