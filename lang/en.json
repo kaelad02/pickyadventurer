@@ -9,7 +9,11 @@
     },
     "ACTIONS": {
       "addAll": "Add All",
-      "removeAll": "Remove All"
+      "removeAll": "Remove All",
+      "ImportSubmitConfirm": "Confirm and Import Adventure"
     }
+  },
+  "ADVENTURE": {
+    "ImportSubmit": "Import Adventure (Picky)..."
   }
 }

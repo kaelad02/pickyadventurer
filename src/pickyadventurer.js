@@ -107,7 +107,7 @@ class Picker extends HandlebarsApplicationMixin(ApplicationV2) {
   }
 
   #getFooterButtons() {
-    return [{ type: "submit", icon: "fa-solid fa-download", label: "ADVENTURE.ImportSubmit" }];
+    return [{ type: "submit", icon: "fa-solid fa-download", label: "PICKER.ACTIONS.ImportSubmitConfirm" }];
   }
 
   #getDocumentList(toImport) {
