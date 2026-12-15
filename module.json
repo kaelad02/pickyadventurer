@@ -1,7 +1,7 @@
 {
   "id": "pickyadventurer",
   "title": "Picky Adventurer",
-  "version": "0.1",
+  "version": "0.2",
   "description": "Picky Adventurer lets you pick what parts of an adventure to import.",
   "compatibility": {
     "minimum": "13",
